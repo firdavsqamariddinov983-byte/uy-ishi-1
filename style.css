@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.container {
+    display: flex;
+    background-color: #7c4dff;
+    padding: 10px;
+    margin-bottom: 20px;
+    height: 60px;
+    border-radius: 8px;
+}
+
+.box {
+    width: 50px;
+    height: 40px;
+    background-color: #ffb74d;
+    border-radius: 4px;
+}
+
+/* justify-content turlari */
+.flex-start {
+    justify-content: flex-start;
+}
+
+.flex-end {
+    justify-content: flex-end;
+}
+
+.center {
+    justify-content: center;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.space-around {
+    justify-content: space-around;
+}
+
+.space-evenly {
+    justify-content: space-evenly;
+}
